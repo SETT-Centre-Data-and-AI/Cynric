@@ -1,3 +1,9 @@
+## v1.7.10 (2026-12-08)
+
+### Feat
+
+- **valediction**: updated as per valediction 1.9.3
+
 ## v1.7.9 (2026-10-14)
 
 ### Feat
